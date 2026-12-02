@@ -1,5 +1,5 @@
 export const site='https://washokuya-taisho-kumamoto.vercel.app';
-export const name='和食家たい勝';
+export const name="和食家たい勝";
 export const address='熊本県熊本市中央区花畑町13-27 中通りビル1F';
 export const phone='096-353-2739';
 export const map='https://www.google.com/maps/place/和食家たい勝/data=!4m2!3m1!1s0x3540f472b1fb20ab:0x3e6a887da5c55eb7';
